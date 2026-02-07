@@ -1,0 +1,11 @@
+.Products {
+  padding: 40px 0;
+  background-color: aliceblue;
+}
+
+.productCard {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
